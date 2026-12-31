@@ -33,7 +33,7 @@
 
         <!-- Language Selector -->
         <div class="lang-select">
-            <select id="langSwitcher" class="form-select">
+            <select id="langSwitcher" class="form-select" aria-label="Language">
                 <option value="en">English</option>
                 <option value="ru">Русский</option>
                 <option value="uz">O‘zbekcha</option>
@@ -95,15 +95,15 @@
                 <div class="row g-3">
                     <div class="col-md-6">
                         <label for="name" class="form-label" data-t="contact.nameLabel">Name</label>
-                        <input type="text" class="form-control" id="name" placeholder="John Doe">
+                        <input type="text" class="form-control" id="name" placeholder="John Doe" data-t-placeholder="contact.namePlaceholder">
                     </div>
                     <div class="col-md-6">
                         <label for="email" class="form-label" data-t="contact.emailLabel">Email</label>
-                        <input type="email" class="form-control" id="email" placeholder="you@example.com">
+                        <input type="email" class="form-control" id="email" placeholder="you@example.com" data-t-placeholder="contact.emailPlaceholder">
                     </div>
                     <div class="col-12">
                         <label for="message" class="form-label" data-t="contact.messageLabel">Message</label>
-                        <textarea class="form-control" id="message" rows="5" placeholder="Your message..."></textarea>
+                        <textarea class="form-control" id="message" rows="5" placeholder="Your message..." data-t-placeholder="contact.messagePlaceholder"></textarea>
                     </div>
                 </div>
                 <div class="text-center mt-4">
@@ -117,8 +117,8 @@
     <footer class="text-center">
         <div class="container">
             <p class="mb-1" data-t="footer.contact">Need help? Contact us anytime.</p>
-            <p class="mb-1" data-t="footer.about"><a href="#">About our company</a></p>
-            <p class="mb-1" data-t="footer.terms"><a href="#">Terms & Conditions</a></p>
+            <p class="mb-1"><a href="#" data-t="footer.about">About our company</a></p>
+            <p class="mb-1"><a href="#" data-t="footer.terms">Terms &amp; Conditions</a></p>
             <p class="mb-0" data-t="footer.copyright">© 2026 All rights reserved.</p>
         </div>
     </footer>

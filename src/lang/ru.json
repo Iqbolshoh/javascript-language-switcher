@@ -36,8 +36,11 @@
     "contact": {
         "title": "Свяжитесь с нами",
         "nameLabel": "Имя",
+        "namePlaceholder": "Иван Иванов",
         "emailLabel": "Эл. почта",
+        "emailPlaceholder": "you@example.com",
         "messageLabel": "Сообщение",
+        "messagePlaceholder": "Ваше сообщение...",
         "sendButton": "Отправить сообщение"
     },
     "footer": {

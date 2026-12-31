@@ -36,8 +36,11 @@
     "contact": {
         "title": "Biz bilan bog‘laning",
         "nameLabel": "Ismingiz",
+        "namePlaceholder": "Ali Valiyev",
         "emailLabel": "Elektron pochta",
+        "emailPlaceholder": "you@example.com",
         "messageLabel": "Xabaringiz",
+        "messagePlaceholder": "Xabaringiz...",
         "sendButton": "Xabar yuborish"
     },
     "footer": {

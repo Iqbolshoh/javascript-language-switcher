@@ -36,8 +36,11 @@
   "contact": {
     "title": "Contact Us",
     "nameLabel": "Name",
+    "namePlaceholder": "John Doe",
     "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
     "messageLabel": "Message",
+    "messagePlaceholder": "Your message...",
     "sendButton": "Send Message"
   },
   "footer": {
