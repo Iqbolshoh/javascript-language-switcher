@@ -36,8 +36,11 @@
     "contact": {
         "title": "Бо мо тамос гиред",
         "nameLabel": "Ном",
+        "namePlaceholder": "Алӣ Валиев",
         "emailLabel": "Email",
+        "emailPlaceholder": "you@example.com",
         "messageLabel": "Паём",
+        "messagePlaceholder": "Паёми шумо...",
         "sendButton": "Фиристодани паём"
     },
     "footer": {
