@@ -1,32 +1,32 @@
 {
     "site": {
-        "title": "Ko‘p tilli JavaScript veb-sayti"
+        "title": "Köp tilli JavaScript veb-sayti"
     },
     "navbar": {
         "brand": "Language Switcher",
-        "home": "Bosh sahifa",
+        "home": "Boş sahifa",
         "about": "Biz haqimizda",
         "services": "Xizmatlar",
-        "contact": "Bog‘lanish"
+        "contact": "Boğlaniş"
     },
     "hero": {
-        "title": "Ko‘p tilli saytimizga xush kelibsiz!",
-        "subtitle": "Biz JavaScript asosida ko‘p tilli, zamonaviy saytlar yaratamiz.",
-        "button": "Boshlash"
+        "title": "Köp tilli saytimizga xuş kelibsiz!",
+        "subtitle": "Biz JavaScript asosida köp tilli, zamonaviy saytlar yaratamiz.",
+        "button": "Boşlaş"
     },
     "features": {
         "title": "Nega aynan biz?",
-        "desc": "Biz tezlik, xavfsizlik va zamonaviy texnologiyalarni uyg‘unlashtirib, yuqori sifatli veb-saytlar yaratamiz."
+        "desc": "Biz tezlik, xavfsizlik va zamonaviy texnologiyalarni uyğunlaştirib, yuqori sifatli veb-saytlar yaratamiz."
     },
     "card": {
-        "title": "Tezkor dasturlash",
+        "title": "Tezkor dasturlaş",
         "description": "Biz tez va toza JavaScript ilovalarni yaratamiz.",
         "button": "Batafsil"
     },
     "card2": {
-        "title": "Kuchli imkoniyatlar",
+        "title": "Kuçli imkoniyatlar",
         "description": "Hamma zamonaviy funksiyalarni bitta platformada taqdim etamiz.",
-        "button": "O‘rganing"
+        "button": "Örganing"
     },
     "card3": {
         "title": "Xavfsiz tizimlar",
@@ -34,19 +34,19 @@
         "button": "Himoyalang"
     },
     "contact": {
-        "title": "Biz bilan bog‘laning",
+        "title": "Biz bilan boğlaning",
         "nameLabel": "Ismingiz",
         "namePlaceholder": "Ali Valiyev",
-        "emailLabel": "Elektron pochta",
+        "emailLabel": "Elektron poçta",
         "emailPlaceholder": "you@example.com",
         "messageLabel": "Xabaringiz",
         "messagePlaceholder": "Xabaringiz...",
-        "sendButton": "Xabar yuborish"
+        "sendButton": "Xabar yuboriş"
     },
     "footer": {
-        "contact": "Yordam kerakmi? Istalgan vaqtda bog‘laning.",
+        "contact": "Yordam kerakmi? Istalgan vaqtda boğlaning.",
         "about": "Kompaniyamiz haqida",
-        "terms": "Foydalanish shartlari",
-        "copyright": "© 2026 Barcha huquqlar himoyalangan."
+        "terms": "Foydalaniş şartlari",
+        "copyright": "© 2026 Barça huquqlar himoyalangan."
     }
 }

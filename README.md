@@ -8,9 +8,9 @@
 ![No build step](https://img.shields.io/badge/build-not_needed-lightgrey?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-**JavaScript Language Switcher** is a small **multilingual landing page** that changes every piece of text on the page **instantly, without a reload**. You mark an element with `data-t="key"`, put the translations into one JSON file per language, and about 80 lines of **plain JavaScript** do the rest: load the file, fill in the text, translate form placeholders and the browser tab title, set `<html lang>`, and remember the choice in `localStorage`. It ships with **English, Русский, O‘zbekcha and Тоҷикӣ**. No framework, no build step — a clear reference project for learning i18n in vanilla JavaScript.
+**JavaScript Language Switcher** is a small **multilingual landing page** that changes every piece of text on the page **instantly, without a reload**. You mark an element with `data-t="key"`, put the translations into one JSON file per language, and about 80 lines of **plain JavaScript** do the rest: load the file, fill in the text, translate form placeholders and the browser tab title, set `<html lang>`, and remember the choice in `localStorage`. It ships with **English, Русский, Özbekça and Тоҷикӣ**. No framework, no build step — a clear reference project for learning i18n in vanilla JavaScript.
 
-![Desktop — English](./screenshots/desktop-en.jpg)
+![Desktop — English](./screenshots/desktop-en.webp)
 
 ## 📑 Table of Contents
 
@@ -42,24 +42,24 @@
 
 | English | Русский |
 | :---: | :---: |
-| ![English](./screenshots/desktop-en.jpg) | ![Russian](./screenshots/desktop-ru.jpg) |
-| **O‘zbekcha** | **Тоҷикӣ** |
-| ![Uzbek](./screenshots/desktop-uz.jpg) | ![Tajik](./screenshots/desktop-tj.jpg) |
+| ![English](./screenshots/desktop-en.webp) | ![Russian](./screenshots/desktop-ru.webp) |
+| **Özbekça** | **Тоҷикӣ** |
+| ![Uzbek](./screenshots/desktop-uz.webp) | ![Tajik](./screenshots/desktop-tj.webp) |
 | **Language dropdown** | **Full page** |
-| ![Language dropdown](./screenshots/desktop-dropdown.jpg) | ![Full page](./screenshots/desktop-full.jpg) |
+| ![Language dropdown](./screenshots/desktop-dropdown.webp) | ![Full page](./screenshots/desktop-full.webp) |
 
 ### 📱 Mobile
 
-| English | Русский | O‘zbekcha | Тоҷикӣ |
+| English | Русский | Özbekça | Тоҷикӣ |
 | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/mobile-en.jpg" alt="Mobile English" width="180"> | <img src="./screenshots/mobile-ru.jpg" alt="Mobile Russian" width="180"> | <img src="./screenshots/mobile-uz.jpg" alt="Mobile Uzbek" width="180"> | <img src="./screenshots/mobile-tj.jpg" alt="Mobile Tajik" width="180"> |
+| <img src="./screenshots/mobile-en.webp" alt="Mobile English" width="180"> | <img src="./screenshots/mobile-ru.webp" alt="Mobile Russian" width="180"> | <img src="./screenshots/mobile-uz.webp" alt="Mobile Uzbek" width="180"> | <img src="./screenshots/mobile-tj.webp" alt="Mobile Tajik" width="180"> |
 | **Language dropdown** | **Navigation menu** | | |
-| <img src="./screenshots/mobile-dropdown.jpg" alt="Mobile language dropdown" width="180"> | <img src="./screenshots/mobile-menu.jpg" alt="Mobile navigation menu" width="180"> | | |
+| <img src="./screenshots/mobile-dropdown.webp" alt="Mobile language dropdown" width="180"> | <img src="./screenshots/mobile-menu.webp" alt="Mobile navigation menu" width="180"> | | |
 
 ## 🧭 How to Use
 
 1. Open the page — it starts in **English**, or in the language you picked last time.
-2. Choose **English**, **Русский**, **O‘zbekcha** or **Тоҷикӣ** in the dropdown at the top right (on phones it sits under the logo).
+2. Choose **English**, **Русский**, **Özbekça** or **Тоҷикӣ** in the dropdown at the top right (on phones it sits under the logo).
 3. All text changes at once: the hero, the feature cards, the contact form (labels **and** placeholders), the footer and the tab title.
 4. Reload the page or come back later — your language is still selected.
 
